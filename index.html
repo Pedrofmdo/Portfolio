@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Oliveira | Full Stack Developer</title>
+  <meta name="description" content="Portfolio profissional de Pedro Oliveira, desenvolvedor full stack com loja de ebooks e cursos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="grid-noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="#inicio" class="logo">Pedro<span>Dev</span></a>
+      <nav id="menuLinks" class="menu-links" aria-label="Navegacao principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#loja">Loja</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">Tema</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuLinks">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero container reveal">
+      <div class="hero-copy">
+        <p class="badge">Full Stack Developer</p>
+        <h1>Produtos web profissionais, com foco em resultado e escala.</h1>
+        <p class="hero-text">
+          Sou Pedro Oliveira. Desenvolvo interfaces modernas e backend robusto para transformar ideia em produto de verdade.
+          Tambem opero uma loja digital com conteudos para devs que querem evoluir mais rapido.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-solid">Ver projetos</a>
+          <a href="#loja" class="btn btn-outline">Entrar na loja</a>
+        </div>
+        <div class="social-inline">
+          <a href="https://github.com/Pedrofmdo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/pedrooliver4444/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://instagram.com/020_pedro_y" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.tiktok.com/@cactudev" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <figure class="profile-photo">
+          <img src="Imgs/Rosto.jpeg" alt="Foto de Pedro Oliveira">
+        </figure>
+        <h2>Resumo tecnico</h2>
+        <ul>
+          <li><strong>Frontend</strong><span>Angular, React, JavaScript, TypeScript, Tailwind, Next.js</span></li>
+          <li><strong>Backend</strong><span>Go, APIs REST, MongoDB, PostgreSQL, Nest.js</span></li>
+          <li><strong>Outras skills</strong><span>Montagem de computadores e basico de redes</span></li>
+          <li><strong>Ferramentas</strong><span>Notion, Canva e Google Tools</span></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="sobre" class="section container reveal">
+      <div class="section-header">
+        <p class="kicker">Sobre</p>
+        <h2>Dev com visao de produto e execucao ponta a ponta</h2>
+      </div>
+      <div class="about-layout">
+        <p class="about-text">
+          Tenho experiencia em desenvolvimento web completo: da interface ao banco de dados, passando por arquitetura e entrega.
+          Minha proposta e criar software bonito, rapido e facil de manter. Tambem tenho vivencia com hardware, montagem e manutencao de computadores,
+          alem de conhecimento basico em redes para diagnostico e suporte tecnico.
+        </p>
+        <div class="about-cards">
+          <article>
+            <h3>Foco em qualidade</h3>
+            <p>Codigo organizado, componentes reutilizaveis e performance como prioridade.</p>
+          </article>
+          <article>
+            <h3>Foco em negocio</h3>
+            <p>Cada funcionalidade e pensada para gerar resultado real para o produto.</p>
+          </article>
+          <article>
+            <h3>Entrega constante</h3>
+            <p>Iteracoes curtas, boa comunicacao e evolucao continua.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section container reveal">
+      <div class="section-header">
+        <p class="kicker">Stack</p>
+        <h2>Tecnologias e ferramentas que uso no dia a dia</h2>
+      </div>
+      <div class="stack-layout">
+        <article class="stack-card">
+          <h3>Tecnologias principais</h3>
+          <div class="chip-group">
+            <span>Angular</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Next.js</span>
+            <span>Nest.js</span>
+            <span>Go</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>MongoDB</span>
+            <span>PostgreSQL</span>
+            <span>Tailwind</span>
+          </div>
+        </article>
+        <article class="stack-card">
+          <h3>Outras ferramentas</h3>
+          <div class="chip-group">
+            <span>Notion</span>
+            <span>Canva</span>
+            <span>Google Tools</span>
+            <span>GitHub</span>
+            <span>Figma</span>
+            <span>Docker</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="section container reveal">
+      <div class="section-header section-inline">
+        <div>
+          <p class="kicker">Projetos</p>
+          <h2>Projetos com estruturas detalhadas</h2>
+        </div>
+        <p class="section-note">Cada card abaixo permite abrir detalhes tecnicos, desafio e resultado.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <header>
+            <p class="project-label">Saas</p>
+            <h3>Painel de Atendimento Clinico</h3>
+          </header>
+          <p>Plataforma para centralizar tickets, distribuicao de chamados e monitoramento de dados</p>
+          <div class="project-meta">
+            <span>Angular + Go + PostgreSQL</span>
+            <a href="#" aria-label="Abrir case do projeto">Ver case</a>
+          </div>
+          <details class="project-details">
+            <summary>Ver detalhes tecnicos</summary>
+            <div class="project-details-body">
+              <h4>Desafio</h4>
+              <p>A equipe pensou num software, que fosse do ramo de atendimento clinico, para centralizar chamados e monitorar dados de atendimento.</p>
+              <h4>Solucoes</h4>
+              <ul>
+                <li>Arquitetura modular com API em Go e banco relacional.</li>
+                <li>Painel com filtros por prioridade, fila e responsavel.</li>
+                <li>Funcionalidades como anexo de arquivos e historico de chamados, e diversas outras.</li>
+              </ul>
+              <h4>Resultado</h4>
+              <p>Plataforma com maior controle sobre chamados e dados de atendimento, facilitando a tomada de decisao.</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="project-card">
+          <header>
+            <p class="project-label">E-commerce</p>
+            <h3>Loja Digital para Produtos Tecnicos</h3>
+          </header>
+          <p>E-commerce focado em conversao com checkout otimizado, area de membros e automacao de entrega.</p>
+          <div class="project-meta">
+            <span>Angular + Node + MongoDB</span>
+            <a href="#" aria-label="Abrir case do projeto">Ver case</a>
+          </div>
+          <details class="project-details">
+            <summary>Ver detalhes tecnicos</summary>
+            <div class="project-details-body">
+              <h4>Desafio</h4>
+              <p>Baixa taxa de conversao e muitas etapas ate o pagamento final.</p>
+              <h4>Solucoes</h4>
+              <ul>
+                <li>Fluxo de checkout simplificado com Kiwify e paginas de venda mais objetivas.</li>
+                <li>Integracao de pagamento e envio automatico de acesso.</li>
+                <li>Painel interno para acompanhar pedidos e funil de vendas.</li>
+              </ul>
+              <h4>Resultado</h4>
+              <p>Mais conversoes e reducao de atrito no processo de compra.</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="project-card">
+          <header>
+            <p class="project-label">Analytics</p>
+            <h3>Dashboard de Performance Comercial</h3>
+          </header>
+          <p>Painel com visualizacao de KPIs por periodo, equipe e canal de origem, com filtros inteligentes.</p>
+          <div class="project-meta">
+            <span>React + TypeScript + PostgreSQL</span>
+            <a href="#" aria-label="Abrir case do projeto">Ver case</a>
+          </div>
+          <details class="project-details">
+            <summary>Ver detalhes tecnicos</summary>
+            <div class="project-details-body">
+              <h4>Desafio</h4>
+              <p>Dados espalhados em planilhas sem consistencia para tomada de decisao.</p>
+              <h4>Solucoes</h4>
+              <ul>
+                <li>Consolidacao de dados em banco unico com consultas otimizadas.</li>
+                <li>Interface com comparativo entre periodos e equipes.</li>
+                <li>Exportacao automatica para relatorios semanais.</li>
+              </ul>
+              <h4>Resultado</h4>
+              <p>Decisoes comerciais mais rapidas e orientadas por dados.</p>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="loja" class="section container reveal">
+      <div class="section-header section-inline">
+        <div>
+          <p class="kicker">Loja Virtual</p>
+          <h2>Ebooks e cursos para acelerar sua evolucao como dev</h2>
+        </div>
+        <p class="section-note">Mantenha os links de checkout nos botoes para vender direto por plataforma externa.</p>
+      </div>
+
+      <div class="store-filter" role="tablist" aria-label="Filtrar produtos">
+        <button class="filter-btn active" data-filter="all" type="button">Todos</button>
+        <button class="filter-btn" data-filter="ebook" type="button">Ebooks</button>
+        <button class="filter-btn" data-filter="curso" type="button">Cursos</button>
+      </div>
+
+      <div class="store-grid">
+        <article class="store-card featured" data-category="ebook">
+          <p class="store-tag">Ebook premium</p>
+          <h3>Roadmap Full Stack Profissional</h3>
+          <p>Guia completo para sair do nivel basico e construir projetos comerciais com padrao de mercado.</p>
+          <ul>
+            <li>Plano de estudo por fase</li>
+            <li>Modelos de arquitetura</li>
+            <li>Checklist de deploy e portfolio</li>
+          </ul>
+          <div class="store-footer">
+            <strong>R$ 79</strong>
+            <a href="#" class="btn btn-solid">Comprar ebook</a>
+          </div>
+        </article>
+
+        <article class="store-card" data-category="curso">
+          <p class="store-tag">Curso</p>
+          <h3>React + TypeScript na pratica</h3>
+          <p>Curso orientado a projeto real, com componentes escalaveis e boas praticas de arquitetura front-end.</p>
+          <ul>
+            <li>Aulas diretas ao ponto</li>
+            <li>Projeto completo para portfolio</li>
+            <li>Atualizacoes futuras</li>
+          </ul>
+          <div class="store-footer">
+            <strong>R$ 297</strong>
+            <a href="#" class="btn btn-solid">Comprar curso</a>
+          </div>
+        </article>
+
+        <article class="store-card" data-category="curso">
+          <p class="store-tag">Curso</p>
+          <h3>Go para APIs de alta performance</h3>
+          <p>Formacao para construir APIs confiaveis, seguras e preparadas para crescer sem retrabalho.</p>
+          <ul>
+            <li>Do zero ate deploy</li>
+            <li>Boas praticas de estrutura</li>
+            <li>Monitoramento e logs</li>
+          </ul>
+          <div class="store-footer">
+            <strong>R$ 347</strong>
+            <a href="#" class="btn btn-solid">Comprar curso</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="section container reveal">
+      <div class="contact-shell">
+        <div class="contact-copy">
+          <p class="kicker">Contato</p>
+          <h2>Vamos construir algo forte juntos</h2>
+          <p>Disponivel para freelas, parcerias e desenvolvimento de produto digital.</p>
+          <div class="contact-list">
+            <a href="https://instagram.com/020_pedro_y" target="_blank" rel="noopener noreferrer">Instagram: 020_pedro_y</a>
+            <a href="https://www.tiktok.com/@cactudev" target="_blank" rel="noopener noreferrer">TikTok: @cactudev</a>
+            <a href="https://github.com/Pedrofmdo" target="_blank" rel="noopener noreferrer">GitHub: Pedrofmdo</a>
+            <a href="https://www.linkedin.com/in/pedrooliver4444/" target="_blank" rel="noopener noreferrer">LinkedIn: pedrooliver4444</a>
+          </div>
+        </div>
+        <div class="contact-highlight">
+          <h3>Disponibilidade atual</h3>
+          <p>Aberto para novos projetos web, lojas digitais, sistemas internos e consultoria tecnica.</p>
+          <a href="https://www.linkedin.com/in/pedrooliver4444/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Chamar no LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Pedro Oliveira. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
