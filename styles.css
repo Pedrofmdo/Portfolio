@@ -626,6 +626,17 @@ body {
   margin-bottom: 0.9rem;
 }
 
+.store-status {
+  margin-bottom: 0.8rem;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 0.65rem 0.8rem;
+  color: var(--muted);
+  background: var(--surface-soft);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
 .filter-btn {
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -683,6 +694,32 @@ body {
   display: none;
 }
 
+.store-preview-mode .preview-card {
+  position: relative;
+  pointer-events: none;
+  user-select: none;
+  filter: saturate(0.58);
+}
+
+.store-preview-mode .preview-card:hover {
+  transform: none;
+}
+
+.store-preview-mode .preview-card::after {
+  content: "PREVIA";
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  color: var(--text);
+  background: var(--surface-soft);
+}
+
 .store-tag {
   font-size: 0.76rem;
   text-transform: uppercase;
@@ -713,6 +750,23 @@ body {
 
 .store-footer strong {
   font-size: 1.15rem;
+}
+
+.btn-disabled,
+.btn-disabled:disabled {
+  background: #98a3b8;
+  border-color: #98a3b8;
+  color: #f8fafc;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.92;
+}
+
+[data-theme="dark"] .btn-disabled,
+[data-theme="dark"] .btn-disabled:disabled {
+  background: #5f5a77;
+  border-color: #5f5a77;
+  color: #e9e8f3;
 }
 
 .contact-shell {
