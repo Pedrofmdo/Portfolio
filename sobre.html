@@ -54,7 +54,11 @@
     <section class="section container" style="padding-top: clamp(3rem, 7vw, 5rem);">
       <div class="bio-grid">
         <figure class="bio-photo reveal">
-          <img src="assets/img/rosto.jpeg" alt="Retrato de Pedro Oliveira" width="800" height="1000">
+          <picture>
+            <source srcset="assets/img/rosto.webp" type="image/webp">
+            <img src="assets/img/rosto.jpeg" alt="Retrato de Pedro Oliveira"
+                 width="800" height="1004" decoding="async">
+          </picture>
         </figure>
 
         <div class="bio-body reveal">
