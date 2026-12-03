@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-pedro-medeiros",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Portfólio de Pedro Jorge Fernandes Medeiros: desenvolvimento full stack e suporte de TI",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
